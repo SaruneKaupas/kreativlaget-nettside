@@ -82,8 +82,8 @@ const ARRANGEMENTER = [
     sted: "Ellingsrud torg, prosjektlokalet",
     tekst: "Kom som du er. Hvert juletre blir unikt.\n\nUnder den tradisjonelle julegrantenningen på Ellingsrud arrangerer Kreativlaget et gratis juleverksted i samarbeid med Forandringshuset.\n\nVi lager små juletrær, pynt til treet og egne julekort. Du trenger ingen forkunnskaper. Det du lager, tar du med hjem. Alle materialer er inkludert.",
     plakat: "bilder/plakater/juleverksted-pynt-2026.jpg",
-    etterpaa: "80 barn, ungdommer og voksne kom innom under julegrantenningen på torget. Vi lagde nisser av kongler med bomullsskjegg, pynt til treet og egne julekort med glitter og paljetter.",
-    kreditt: "I samarbeid med Forandringshuset. Støttet av Sammen for Ellingsrud med midler fra Anthonstiftelsen.",
+    etterpaa: "Over 80 barn, ungdommer og voksne kom innom under julegrantenningen på torget. Vi lagde nisser av kongler med bomullsskjegg, pynt til treet og egne julekort med glitter og paljetter.",
+    kreditt: "I samarbeid med Ellingsrudåsen frivilligsentral og Forandringshuset. Støttet av Sammen for Ellingsrud med midler fra Anthonstiftelsen.",
     foto: "Kreativlaget",
     bilder: [
       { fil: "bilder/arkiv/2026-11-27-juleverksted/01.jpg", alt: "En nisse av kongle med bomullsskjegg og rød lue", pos: "50% 35%" },
@@ -100,7 +100,7 @@ const ARRANGEMENTER = [
     tekst: "Vi binder kranser av grener, kongler og bær fra skogen. Du trenger ingen forkunnskaper. Kom som du er, ingen krans blir lik. Kransen du lager, tar du med hjem. Alle materialer er inkludert.",
     plakat: "bilder/plakater/juleverksted-krans-2026.jpg",
     etterpaa: "Åtte kvinner bandt kranser av bjørkekvister og furugrener og pyntet dem med kongler, sløyfer og julekuler. Alle gikk hjem med sin egen krans.",
-    kreditt: "I samarbeid med Forandringshuset. Støttet av Sammen for Ellingsrud med midler fra Anthonstiftelsen.",
+    kreditt: "I samarbeid med Ellingsrudåsen frivilligsentral og Forandringshuset. Støttet av Sammen for Ellingsrud med midler fra Anthonstiftelsen.",
     foto: "Kreativlaget",
     bilder: [
       { fil: "bilder/arkiv/2026-12-04-krans/01.jpg", alt: "Fire kvinner holder opp kransene sine" },
