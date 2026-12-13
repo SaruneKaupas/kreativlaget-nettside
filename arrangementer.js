@@ -108,5 +108,14 @@ const ARRANGEMENTER = [
       { fil: "bilder/arkiv/2026-12-04-krans/03.jpg", alt: "Goutami og en deltaker binder kranser ved bordet", pos: "50% 35%" },
       { fil: "bilder/arkiv/2026-12-04-krans/04.jpg", alt: "En deltaker kikker gjennom kransen sin", pos: "50% 35%" }
     ]
+  },
+  {
+    dato: "2026-12-18",
+    tid: "17.30–19.30",
+    tittel: "Kortverksted",
+    sted: "Forandringshuset Grønland",
+    tekst: "For ungdom fra 14 til 21 år.\n\nIngen kort blir like. Lag et kort til noen du er glad i. Til bursdag, til en venn, til familien, til Eid, til jul, eller med et tema du velger selv. Vi klipper, limer og tegner, og lager kort med deler som beveger seg. Du trenger ingen forkunnskaper. Det du lager, tar du med hjem.\n\nVi byr på enkel servering: snacks, kaffe og te. Verkstedet er gratis, og alle materialer er inkludert.",
+    plakat: "bilder/plakater/kortverksted-gronland-2026.jpg",
+    kreditt: "I samarbeid med Forandringshuset. Støttet av Bydel Gamle Oslo, frivillighetsmidler."
   }
 ];
