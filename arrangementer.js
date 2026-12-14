@@ -114,7 +114,7 @@ const ARRANGEMENTER = [
     tid: "17.30–19.30",
     tittel: "Kortverksted",
     sted: "Forandringshuset Grønland, Grønlandsleiret 41, 0190 Oslo",
-    tekst: "For ungdom fra 13 til 26 år.\n\nIngen kort blir like. Lag et kort til noen du er glad i. Til bursdag, til en venn, til familien, til Eid, til jul, eller med et tema du velger selv. Vi klipper, limer og tegner, og lager kort med deler som beveger seg. Du trenger ingen forkunnskaper. Det du lager, tar du med hjem.\n\nVi byr på enkel servering: snacks, kaffe og te. Verkstedet er gratis, og alle materialer er inkludert.",
+    tekst: "Åpent for alle.\n\nIngen kort blir like. Lag et kort til noen du er glad i. Til bursdag, til en venn, til familien, til Eid, til jul, eller med et tema du velger selv. Vi klipper, limer og tegner, og lager kort med deler som beveger seg. Du trenger ingen forkunnskaper. Det du lager, tar du med hjem.\n\nVi byr på enkel servering: snacks, kaffe og te. Verkstedet er gratis, og alle materialer er inkludert.",
     plakat: "bilder/plakater/kortverksted-gronland-2026.jpg",
     kreditt: "I samarbeid med Forandringshuset. Støttet av Bydel Gamle Oslo, frivillighetsmidler."
   }
